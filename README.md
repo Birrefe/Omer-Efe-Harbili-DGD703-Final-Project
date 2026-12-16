@@ -61,9 +61,9 @@ Assets/
 
 | # | Screen | What's on it | Goes to | Status |
 |---|--------|--------------|---------|--------|
-| 1 | Splash | Logo, loading bar | Main Menu (auto) | Wireframed |
-| 2 | Main Menu | Breathing title, ghost background, Play, Settings, Quit | Game, Settings | In Unity |
-| 3 | Settings | Volume slider, music toggle, quality dropdown, Back | Main Menu / Pause | Wireframed |
+| 1 | Splash | Logo, loading bar | Main Menu (auto) | Done |
+| 2 | Main Menu | Breathing title, ghost background, Play, Settings, Quit | Game, Settings | Done |
+| 3 | Settings | Volume slider, music toggle, quality dropdown, Back | Main Menu / Pause | Done |
 | 4 | Game HUD | Survival timer, score, Swarm Meter, Pause button | Pause, Game Over / Win | Wireframed |
 | 5 | Pause | Resume, Settings, Main Menu | Game, Settings, Main Menu | Wireframed |
 | 6 | Game Over / Win | Result ("Swarm Survived" / "Overrun"), time survived, score, Restart, Main Menu | Game, Main Menu | Wireframed |
@@ -77,11 +77,14 @@ Status: Planned / Wireframed / In Unity / Done
 | 1 | Main Menu buttons | Punch scale | Click | DOPunchScale | Done |
 | 2 | Title | Breathing | Always (loop) | DOScale + Yoyo | Done |
 | 3 | Main Menu buttons | Lift up | Mouse hover | DOAnchorPosY | Done |
-| 4 | Splash bar | Fill, then punch | Scene start | DOFillAmount, DOPunchScale | Planned |
+| 4 | Splash bar | Fill, then punch | Scene start | DOFillAmount, DOPunchScale | Done |
 | 5 | Score text | Pop | A ghost is destroyed | DOPunchScale | Planned |
 | 6 | Swarm Meter | Shake and flash | Meter goes above 75% | DOShakeAnchorPos, DOColor | Planned |
 | 7 | Pause panel | Slide in from the top | ESC / Pause button | DOAnchorPosY | Planned |
 | 8 | Game Over / Win panel | Scale in + fade | Game ends | DOScale, DOFade | Planned |
+| 9 | Splash logo | Scale up + fade in | Scene start | DOScale, DOFade | DOne |
+| 10 | Splash screen | Fade out, then Main Menu | Bar is full | DOFade | Done |
+| 11 | Settings panel | Pop + fade in, faster on close | Settings / Back button | DOScale, DOFade | Done |
 
 ## 9. Playtest
 
