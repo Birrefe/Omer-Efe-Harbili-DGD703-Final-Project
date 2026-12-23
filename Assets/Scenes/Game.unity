@@ -558,6 +558,15 @@ MonoBehaviour:
   ghostSprite: {fileID: 21300000, guid: 723ba17fd09546c6871d9aa3578e2e7e, type: 3}
   backgroundSprite: {fileID: 5664898451448808665, guid: 348f328c941e99d42898f507ef4203f1, type: 3}
   roundedSprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  gameMusic: {fileID: 8300000, guid: ce5cb5350c8dc414fb2370e7cbdcf145, type: 3}
+  shootSound: {fileID: 8300000, guid: ade139202f784923b2734f721f1bc57a, type: 3}
+  ghostHitSound: {fileID: 8300000, guid: f77f879b4c944ff2a03df8d220c6eea0, type: 3}
+  ghostPopSound: {fileID: 8300000, guid: fd7806bdc01f424fb157ca4d2f23408e, type: 3}
+  clickSound: {fileID: 8300000, guid: 3b058a5115844e51bda569c8653097f6, type: 3}
+  levelUpSound: {fileID: 8300000, guid: ee0feb6a7d5b4f2595a2948a3078d306, type: 3}
+  waveSound: {fileID: 8300000, guid: 44504b7134a14c5098e463a4225e142a, type: 3}
+  winSound: {fileID: 8300000, guid: 7b9e8e95a5eb4635b3c082b0f5be9849, type: 3}
+  loseSound: {fileID: 8300000, guid: 9e7aee7573df4f16a2d1e60a4791f9fa, type: 3}
   roundDuration: 180
   maxGhosts: 30
   mainMenuSceneName: MainMenu

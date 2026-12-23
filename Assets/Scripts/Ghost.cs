@@ -74,6 +74,7 @@ public class Ghost : MonoBehaviour
         if (health > 0)
         {
             // Buyuk hayalet henuz olmedi: sadece sarsilsin
+            gameManager.Audio.PlayGhostHit();
             rect.DOComplete();
             rect.DOPunchScale(Vector3.one * 0.25f, 0.2f, 6, 0.5f).SetLink(gameObject);
             return;
@@ -90,6 +91,7 @@ public class Ghost : MonoBehaviour
         alive = false;
         gameManager.UnregisterGhost(this);
         if (giveScore) gameManager.AddScore(points);
+        gameManager.Audio.PlayGhostPop();
 
         // Buyuyerek ve kaybolarak yok olsun
         rect.DOKill();

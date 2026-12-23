@@ -582,6 +582,8 @@ MonoBehaviour:
   duration: 0.3
   vibrato: 8
   elasticity: 0.6
+  clickSound: {fileID: 8300000, guid: 3b058a5115844e51bda569c8653097f6, type: 3}
+  clickVolume: 0.7
 --- !u!1 &303192432
 GameObject:
   m_ObjectHideFlags: 0
@@ -1416,6 +1418,8 @@ MonoBehaviour:
   duration: 0.3
   vibrato: 8
   elasticity: 0.6
+  clickSound: {fileID: 8300000, guid: 3b058a5115844e51bda569c8653097f6, type: 3}
+  clickVolume: 0.7
 --- !u!1 &742702669
 GameObject:
   m_ObjectHideFlags: 0
@@ -3990,6 +3994,8 @@ MonoBehaviour:
   duration: 0.3
   vibrato: 8
   elasticity: 0.6
+  clickSound: {fileID: 8300000, guid: 3b058a5115844e51bda569c8653097f6, type: 3}
+  clickVolume: 0.7
 --- !u!1 &2011503872
 GameObject:
   m_ObjectHideFlags: 0
@@ -4793,6 +4799,8 @@ MonoBehaviour:
   duration: 0.3
   vibrato: 8
   elasticity: 0.6
+  clickSound: {fileID: 8300000, guid: 3b058a5115844e51bda569c8653097f6, type: 3}
+  clickVolume: 0.7
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

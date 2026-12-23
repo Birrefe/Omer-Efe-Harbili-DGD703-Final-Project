@@ -8,6 +8,9 @@ public static class UIFactory
 {
     public static readonly Vector2 Center = new Vector2(0.5f, 0.5f);
 
+    // Koddan olusturulan butonlarin tiklama sesi (GameManager ayarlar)
+    public static AudioClip ClickSound { get; set; }
+
     public static Color Hex(string hex, float alpha = 1f)
     {
         Color color;
@@ -88,7 +91,7 @@ public static class UIFactory
 
         CreateText(name + "Text", image.transform, Center, Vector2.zero, size, label, fontSize, textColor);
 
-        image.gameObject.AddComponent<ButtonPunch>();
+        image.gameObject.AddComponent<ButtonPunch>().SetClickSound(ClickSound);
         image.gameObject.AddComponent<ButtonHover>();
         return button;
     }

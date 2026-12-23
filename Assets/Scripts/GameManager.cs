@@ -14,6 +14,17 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Sprite backgroundSprite;
     [SerializeField] private Sprite roundedSprite;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip gameMusic;
+    [SerializeField] private AudioClip shootSound;
+    [SerializeField] private AudioClip ghostHitSound;
+    [SerializeField] private AudioClip ghostPopSound;
+    [SerializeField] private AudioClip clickSound;
+    [SerializeField] private AudioClip levelUpSound;
+    [SerializeField] private AudioClip waveSound;
+    [SerializeField] private AudioClip winSound;
+    [SerializeField] private AudioClip loseSound;
+
     [Header("Rules")]
     [SerializeField] private float roundDuration = 1200f; // saniye (20 dakika)
     [SerializeField] private int maxGhosts = 35;          // bu sayiya ulasinca Swarm Meter %100 olur
@@ -26,6 +37,7 @@ public class GameManager : MonoBehaviour
     private SkillPanel skillPanel;
     private GameHUD hud;
     private GhostSpawner spawner;
+    private GameAudio gameAudio;
     private GameOverPanel gameOverPanel;
     private float timeLeft;
     private int score;
@@ -37,6 +49,7 @@ public class GameManager : MonoBehaviour
     public bool IsChoosingSkill => skillPanel != null && skillPanel.IsOpen;
     public bool IsPaused => (pauseMenu != null && pauseMenu.IsOpen) || IsChoosingSkill;
     public SkillSystem Skills => skills;
+    public GameAudio Audio => gameAudio;
     public int CurrentWave => spawner != null ? spawner.CurrentWave : 0;
     public float SkillProgress => Mathf.Clamp01((float)(score - previousSkillScore) / (nextSkillScore - previousSkillScore));
     public float TimeLeft => timeLeft;
@@ -84,6 +97,7 @@ public class GameManager : MonoBehaviour
     private void OpenSkillChoice()
     {
         Time.timeScale = 0f;
+        gameAudio.PlayLevelUp();
         skillPanel.Show(skills.GetRandomChoices(3));
     }
 
@@ -103,6 +117,7 @@ public class GameManager : MonoBehaviour
     public void AnnounceWave(int wave)
     {
         if (hud != null) hud.ShowWaveBanner(wave);
+        if (gameAudio != null) gameAudio.PlayWave();
     }
 
     private void PurgeGhosts(int count)
@@ -144,6 +159,7 @@ public class GameManager : MonoBehaviour
     {
         IsPlaying = false;
         Time.timeScale = 0f;
+        gameAudio.PlayGameOver(won);
         gameOverPanel.Show(won, roundDuration - timeLeft, score);
     }
 
@@ -154,6 +170,11 @@ public class GameManager : MonoBehaviour
         {
             new GameObject("EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule));
         }
+
+        // Sesler (butonlar olusturulmadan once tiklama sesi ayarlanmali)
+        gameAudio = new GameObject("GameAudio").AddComponent<GameAudio>();
+        gameAudio.Init(gameMusic, shootSound, ghostHitSound, ghostPopSound, levelUpSound, waveSound, winSound, loseSound);
+        UIFactory.ClickSound = clickSound;
 
         // Canvas
         GameObject canvasObject = new GameObject("GameCanvas", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));

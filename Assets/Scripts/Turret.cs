@@ -69,6 +69,7 @@ public class Turret : MonoBehaviour
         {
             nextFireTime = Time.time + 1f / (fireRate * gameManager.Skills.FireRateMultiplier);
             Shoot(barrelBase);
+            gameManager.Audio.PlayShoot();
         }
     }
 
