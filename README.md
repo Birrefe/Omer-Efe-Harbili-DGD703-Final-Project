@@ -90,15 +90,24 @@ Status: Planned / Wireframed / In Unity / Done
 
 (Filled in class on 17 December.)
 
-- Tester:
-- What confused them:
-- What they liked:
-- What I changed after the test:
+- Tester: Ecem Nur Burgu	
+- What confused them: No shooting hint; the start was too slow.
+- What they liked: The juicy menu buttons and the skill cards.
+- What I changed after the test: Added a controls hint, ghost waves and rebalanced the difficulty.
+------------------
+- Tester: Doruk Kaya
+- What confused them: Added a controls hint, ghost waves and rebalanced the difficulty.
+- What they liked: The ghost visuals and the wave banner.
+- What I changed after the test: Added a "MOUSE 1 to shoot" hint and moved skills to higher scores.
+------------------
+- Tester: Belensu Sanin
+- What confused them: The game felt too easy after a few skills.
+- What they liked: The Balatro-style buttons and the sounds.
+- What I changed after the test: Made later waves tougher and the Swarm Meter fill faster.
 
 ## 10. AI Use
 
-- Claude helped me plan the README structure and the screen list.
-- Claude 
+- Claude helped me Sound, Images, How to add DOTween effects, Readme structure. 
 
 ## 11. Credits & Licences
 
